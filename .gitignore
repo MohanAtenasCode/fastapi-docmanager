@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+document.db
+
+# Uploads
+uploads/
+
+# Alembic cache
+alembic/versions/__pycache__/
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
